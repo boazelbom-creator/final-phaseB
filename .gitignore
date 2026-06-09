@@ -1,0 +1,22 @@
+# large / generated artifacts (not in the repo)
+train_venv/
+sd-scripts/
+models/
+dataset/
+output/
+output_run1/
+train.zip
+
+# python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# personal local backups / scratch
+subscrib.png
+*- colab.md
+*.ps1
+
+# OS / editor noise
+.DS_Store
+*.swp

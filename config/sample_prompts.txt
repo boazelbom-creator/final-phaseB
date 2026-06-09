@@ -1,0 +1,3 @@
+mngstyle, a wolf howling at the moon on a cliff --n color, colored, low contrast, blurry, photo, 3d render, sketch, watermark, text --w 512 --h 512 --s 24 --l 7 --d 42
+mngstyle, portrait of an old fisherman with a pipe --n color, colored, low contrast, blurry, photo, 3d render, sketch, watermark, text --w 512 --h 512 --s 24 --l 7 --d 42
+mngstyle, a futuristic city skyline at night --n color, colored, low contrast, blurry, photo, 3d render, sketch, watermark, text --w 512 --h 512 --s 24 --l 7 --d 42
